@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Online Shopping</title>
+    <link rel="stylesheet" href="css/home-page-style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login</title>
+    </head>
+    <body>
+
+          <nav class="navbar">
+        <div class="logo">HOGO BOSS <br>Login</div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Ballina</a></li>
+            <li><a href="rrethnesh.html">Rreth Nesh</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="Login.html">Logout</a></li>
+            
+        </ul>
+        <div class="cart">
+            
+            <a href="#">Shporta</a>
+            
+        </div>
+    </nav>
+        <form id="loginForm" method="post">
+            <div class="login-block">
+                <h1>Login</h1>
+                <input type="text" id="username" placeholder="Përdoruesi" required>
+                <input type="password" id="password" placeholder="Fjalëkalimi" required>
+                <div class="button">
+                    <a id="button" href="index.html">Kyçu</a>
+                </div>
+                
+                <br><a href="#">Regjistrohu</a>
+            </div>
+        </form>
+    
+    <footer>
+        <p>Na kontaktoni: hugoboss@gmail.com | +355 69 123 456</p>
+        <p>Na ndiqni: Facebook <a href="https://www.facebook.com/"><img id="img1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2023_Facebook_icon.svg/2048px-2023_Facebook_icon.svg.png" alt=""></a>
+             | 
+             Instagram <a href="https://www.instagram.com/"><img id="img1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Instagram_simple_icon.svg/768px-Instagram_simple_icon.svg.png?20180504195228" alt=""></a>
+              | 
+             TikTok <a href="https://www.tiktok.com/foryou"><img id="img1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ionicons_logo-tiktok.svg/640px-Ionicons_logo-tiktok.svg.png" alt=""></a></p>
+        <p>&copy; 2025</p>
+    </footer>
+    </body>
+
+    <style>
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: deepskyblue;
+    padding: 50px 70px;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size:20px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #000000;
+}
+
+/* Ikona e shportës */
+.cart img {
+    width: 30px;
+    height: auto;
+}
+.cart a::before{
+    content: "🛒";
+}
+
+
+.cart a {
+    text-decoration: none;
+    color: white;
+}
+
+.cart a:hover{
+    color: black;
+}
+
+main {
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+
+:root {
+    --ngjyrapreferuar: #519b22;
+    --white: white;
+    --black: black;
+    --blue: blue;
+    --color-primary: black;
+    --color-sec: deepskyblue;
+    --color-grey: grey;
+    --color-dark-gray: darkgray;
+}
+
+
+
+/*Log in*/
+        .login-block {
+            margin: 0 auto;
+            width: 300px;
+            padding: 40px;
+            background: #fff;
+            border-radius: 5px;
+            border-top: 1px solid deepskyblue;
+            border-right: 1px solid deepskyblue;
+            border-bottom: 1px solid deepskyblue;
+            border-left: 1px solid deepskyblue;
+            margin-top: 10px;
+        }
+    
+        .login-block input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+    
+        .login-block input:focus {
+            border: 1px solid deepskyblue;
+            outline: none;
+        }
+        .button{
+             width: 100%;
+            height: 45px;
+            background: deepskyblue;
+            box-sizing: border-box;
+            border-radius: 5px;
+            padding-top: 10px;
+        }
+        #button{
+            color: #ffffff;
+            font-size: 20px;
+             font-weight: bold;
+            text-transform: uppercase;
+            font-family: Montserrat;
+            padding-left: 15px;
+            margin-top: 555px;
+        }
+        .button:hover{
+            background-color: #000000;
+            
+        }
+    
+  
+    
+        .login-block h1 {
+            text-align: center;
+            font-size: 24px;
+            text-transform: uppercase;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+    
+        .login-block a {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 25px;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: deepskyblue;
+            margin-left: 100px;
+        }
+        .login-block a:hover{
+            color: #000000;
+        }
+
+         footer{
+    background: deepskyblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+footer p{
+    font-size: 20px;
+}
+#img1{
+    width: 25px;
+}
+    </style>
+
+
+</html>
